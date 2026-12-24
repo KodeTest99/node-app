@@ -1,0 +1,9 @@
+{
+    "name": "node-js-starter",
+    "version": "1.0.0",
+    "private": true,
+    "description": "A simple page served by a Node.js server",
+    "scripts": {
+        "start": "node app.js"
+    }
+}
